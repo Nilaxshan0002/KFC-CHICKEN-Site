@@ -1,0 +1,256 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photos</title>
+<link href="css/bootstrap-4.3.1.css" rel="stylesheet" type="text/css">
+<style>
+  body {
+    background: linear-gradient(to bottom, #FFF3E0, #FFE0B2);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px 0;
+  }
+
+  table {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  th, td {
+    padding: 12px;
+    vertical-align: middle;
+  }
+
+  .header-row {
+    background: linear-gradient(90deg, #A3080C, #FF3B3F);
+    color: white;
+  }
+
+  .header-logo img {
+    border-radius: 15px;
+  }
+
+  .header-title-container {
+    text-align: center;
+    padding: 10px 0;
+  }
+
+  .header-title-container h1 {
+    font-size: 38px;
+    margin: 5px 0;
+    color: #FFD700;
+    text-shadow: 1px 1px 2px #A3080C;
+  }
+
+  .header-title-container p {
+    font-size: 17px;
+    margin: 0;
+    color: #FFFFFF;
+  }
+
+  .nav-btn {
+    background-color: #A3080C;
+    color: #FFFFFF;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 18px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+    cursor: pointer;
+  }
+
+  .nav-btn:hover {
+    background-color: #FF0000;
+    color: #FFFF00;
+    transform: scale(1.05);
+  }
+
+  .banner-img {
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 100%;
+    height: auto;
+  }
+
+  .banner-img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  }
+
+  .food-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+    background-color: #FFF3E0;
+  }
+
+  .food-item {
+    width: 250px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.3s;
+  }
+
+  .food-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  }
+
+  .food-item img {
+    width: 100%;
+    height: 180px; /* fixed height for all images */
+    object-fit: cover; /* ensures image fills container without stretching */
+    border-radius: 10px;
+  }
+
+  .food-item h3 {
+    color: #A3080C;
+    margin: 10px 0 5px 0;
+  }
+
+  .food-item p {
+    font-size: 14px;
+    color: #333;
+    margin: 0 0 10px 0;
+  }
+
+  .contact {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 16px;
+  }
+
+  /* Responsive for smaller screens */
+  @media (max-width: 768px) {
+    .food-grid {
+      gap: 15px;
+    }
+    .food-item {
+      width: 45%; /* 2 items per row */
+    }
+  }
+
+  @media (max-width: 480px) {
+    .food-item {
+      width: 90%; /* 1 item per row on mobile */
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<table>
+  <tbody>
+    <!-- Header -->
+    <tr class="header-row">
+      <th class="header-logo">
+        <img src="KFC pictures/Home page/KFC_logo.svg.png" width="95" height="94" alt="KFC Logo"/>
+      </th>
+      <th colspan="7">
+        <div class="header-title-container">
+          <h1>Kentucky Fried Chicken</h1>
+          <p>Welcome to the Official KFC Sri Lanka Home Page</p>
+        </div>
+      </th>
+    </tr>
+
+    <!-- Navigation -->
+    <tr>
+      <th colspan="8">
+        <div style="background-color: #000000; padding: 10px 0;">
+          <div style="background-color: #FFFFFF; display: flex; justify-content: center; align-items: center; padding: 10px; gap: 15px;">
+            <a href="index.html"><button class="nav-btn">HOME</button></a>
+            <a href="about us.html"><button class="nav-btn">ABOUT US</button></a>
+            <a href="photos.html"><button class="nav-btn">PHOTOS</button></a>
+            <a href="contact us.html"><button class="nav-btn">CONTACT US</button></a>
+          </div>
+        </div>
+      </th>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Food Items Grid -->
+<div class="food-grid">
+  <div class="food-item">
+    <img src="KFC pictures/Fried Chicken.jpeg" alt="Fried Chicken">
+    <h3>Fried Chicken</h3>
+    <p>100% locally sourced, hand-breaded and freshly prepared chicken.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Chicken Burger.jpeg" alt="Chicken Burger">
+    <h3>Chicken Burger</h3>
+    <p>Delicious crispy chicken with fresh lettuce and sauce in a soft bun.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/French Fries.jpg" alt="French Fries">
+    <h3>French Fries</h3>
+    <p>Golden, crispy and perfectly salted fries to complement your meal.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Soft Drinks.jpeg" alt="Soft Drinks">
+    <h3>Soft Drinks</h3>
+    <p>Refreshing beverages to cool down and enjoy your KFC meal.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Desserts.jpeg" alt="Desserts">
+    <h3>Desserts</h3>
+    <p>Sweet treats to finish your meal, including pies and ice creams.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Chicken Bucket.jpg" alt="Chicken Bucket">
+    <h3>Chicken Bucket</h3>
+    <p>Perfect for sharing! Mix of fried chicken pieces in a large bucket.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Zinger Wrap.jpeg" alt="Zinger Wrap">
+    <h3>Zinger Wrap</h3>
+    <p>Spicy fried chicken wrapped with fresh veggies in a soft tortilla.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Hot Wings.jpeg" alt="Hot Wings">
+    <h3>Hot Wings</h3>
+    <p>Perfectly spiced chicken wings, crispy on the outside, juicy inside.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Popcorn Chicken.webp" alt="Popcorn Chicken">
+    <h3>Popcorn Chicken</h3>
+    <p>Small, crunchy chicken bites that are perfect as a snack.</p>
+  </div>
+
+  <div class="food-item">
+    <img src="KFC pictures/Coleslaw.jpg" alt="Coleslaw">
+    <h3>Coleslaw</h3>
+    <p>Creamy, crunchy cabbage salad to balance your meal.</p>
+  </div>
+</div>
+
+<!-- Contact -->
+<div class="contact">
+  <em><strong><a href="mailto:kfc.in.srilanka@gmail.com">kfc.in.srilanka@gmail.com</a></strong></em>
+</div>
+
+</body>
+</html>
